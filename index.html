@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atinouke Bouraima — Développeuse Web & Création de Sites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barre de navigation -->
+  <header>
+    <nav class="navbar">
+      <a href="#accueil" class="logo">Atinouke<span>.dev</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#contact" class="nav-cta">Me contacter</a></li>
+      </ul>
+      <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Section Accueil -->
+  <section id="accueil" class="hero">
+    <div class="hero-content">
+      <span class="badge">Disponible pour vos projets web</span>
+      <h1>Je conçois des sites web modernes, rapides et sur mesure pour développer votre activité.</h1>
+      <p>
+        Bonjour, je suis <strong>Bouraima Atinouke </strong>, développeuse web et étudiante en informatique.
+        J'accompagne les entrepreneurs, marques et particuliers dans la création de leur présence en ligne.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Demander un devis / Me contacter</a>
+        <a href="#realisations" class="btn btn-secondary">Voir mes réalisations</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Services -->
+  <section id="services" class="section">
+    <div class="section-header">
+      <h2>Mes Services</h2>
+      <p>Des solutions web adaptées à vos besoins, du site vitrine à l'application sur mesure.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card service-card">
+        <div class="icon-box">01</div>
+        <h3>Création de Sites Vitrines</h3>
+        <p>Conception de sites élégants, rapides et adaptés aux mobiles (responsive) pour présenter votre entreprise, vos produits ou vos services.</p>
+      </div>
+      <div class="card service-card">
+        <div class="icon-box">02</div>
+        <h3>Applications Web & Outils</h3>
+        <p>Développement d'interfaces interactives, tableaux de bord et outils de gestion connectés à des bases de données sécurisées.</p>
+      </div>
+      <div class="card service-card">
+        <div class="icon-box">03</div>
+        <h3>Refonte & Mise en Ligne</h3>
+        <p>Modernisation d'un site existant, amélioration de l'affichage sur smartphone et déploiement complet de votre site sur Internet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Réalisations (Projets + Certificats PDF) -->
+  <section id="realisations" class="section bg-light">
+    <div class="section-header">
+      <h2>Mes Réalisations</h2>
+      <p>Mes projets développés et mes certificats obtenus, consultables directement en PDF.</p>
+    </div>
+
+    <!-- Filtres interactifs -->
+    <div class="filter-bar" role="tablist" aria-label="Filtrer les réalisations">
+      <button class="filter-btn active" data-filter="all">Tout</button>
+      <button class="filter-btn" data-filter="projet">Projets</button>
+      <button class="filter-btn" data-filter="certificat">Certificats</button>
+    </div>
+
+    <div class="grid-3" id="realisationsGrid">
+
+      <!-- PROJET 1 -->
+      <article class="card item-card" data-category="projet">
+        <div>
+          <span class="item-badge badge-projet">Projet Web</span>
+          <h3>Quiz Interactif Animé</h3>
+          <p>Application web dynamique avec navigation fluide, calcul automatique des scores et design illustré responsive.</p>
+        </div>
+        <div>
+          <p class="tags">HTML5 • CSS3 • JavaScript</p>
+          <div class="item-links">
+            <a href="https://bouraimaatinouke-byte.github.io/Quiz_anim-e/" target="_blank" rel="noopener" class="link-primary">Voir le site ↗</a>
+            <a href="https://github.com/bouraimaatinouke-byte/Quiz_anim-e" target="_blank" rel="noopener" class="link-secondary">Code source</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJET 2 -->
+      <article class="card item-card" data-category="projet">
+        <div>
+          <span class="item-badge badge-projet">Projet Web</span>
+          <h3>CV Professionnel en Ligne</h3>
+          <p>Curriculum vitæ structuré et adaptatif développé en HTML/CSS avec gestion de versions sur Git et GitHub.</p>
+        </div>
+        <div>
+          <p class="tags">HTML5 • CSS3 • Git / GitHub</p>
+          <div class="item-links">
+            <a href="https://github.com/bouraimaatinouke-byte" target="_blank" rel="noopener" class="link-secondary">Voir sur GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJET 3 -->
+      <article class="card item-card" data-category="projet">
+        <div>
+          <span class="item-badge badge-projet">Projet Python</span>
+          <h3>Application PyMoney</h3>
+          <p>Outil de gestion financière permettant l'enregistrement des opérations, l'export de données et l'analyse graphique.</p>
+        </div>
+        <div>
+          <p class="tags">Python • Pandas • Matplotlib</p>
+          <div class="item-links">
+            <a href="https://github.com/bouraimaatinouke-byte/PyMoney" target="_blank" rel="noopener" class="link-secondary">Voir sur GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- CERTIFICAT 1 (PDF) -->
+      <article class="card item-card" data-category="certificat">
+        <div>
+          <span class="item-badge badge-certificat">Certificat PDF</span>
+          <h3>Introduction à la Cybersécurité</h3>
+          <p>Formation suivie auprès de Cisco Networking Academy portant sur les bonnes pratiques de sécurité numérique et la protection des données.</p>
+        </div>
+        <div>
+          <p class="tags">Cisco Networking Academy • 2026</p>
+          <div class="item-links">
+            <button
+              type="button"
+              class="btn-detail"
+              data-title="Introduction à la Cybersécurité"
+              data-issuer="Cisco Networking Academy • Obtenu en 2026"
+              data-desc="Certificat attestant la complétion du parcours d'initiation à la cybersécurité : menaces courantes, sécurité des réseaux et protection des comptes et données."
+              data-pdf="certificats/introduction-cybersecurite.pdf"
+            >
+              Voir en détail
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- CERTIFICAT 2 (PDF) -->
+      <article class="card item-card" data-category="certificat">
+        <div>
+          <span class="item-badge badge-certificat">Certificat PDF</span>
+          <h3>Initiation à l'Intelligence Artificielle</h3>
+          <p>Parcours d'introduction à l'IA avec Cisco Networking Academy couvrant les fondamentaux, usages pratiques et enjeux responsables.</p>
+        </div>
+        <div>
+          <p class="tags">Cisco Networking Academy • 2026</p>
+          <div class="item-links">
+            <button
+              type="button"
+              class="btn-detail"
+              data-title="Initiation à l'Intelligence Artificielle"
+              data-issuer="Cisco Networking Academy • Obtenu en 2026"
+              data-desc="Certificat validant les bases de l'intelligence artificielle, le fonctionnement des modèles, les cas d'usage concrets et l'utilisation éthique des outils IA."
+              data-pdf="certificats/initiation-ia.pdf"
+            >
+              Voir en détail
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- MODÈLE POUR VOS FUTURS CERTIFICATS PDF (à dupliquer et modifier) -->
+      <article class="card item-card" data-category="certificat">
+        <div>
+          <span class="item-badge badge-certificat">Certificat PDF</span>
+          <h3>Titre du prochain Certificat</h3>
+          <p>Description courte des compétences acquises lors de cette formation.</p>
+        </div>
+        <div>
+          <p class="tags">Organisme • Année</p>
+          <div class="item-links">
+            <button
+              type="button"
+              class="btn-detail"
+              data-title="Titre du prochain Certificat"
+              data-issuer="Organisme formateur • Année"
+              data-desc="Détails complets de votre certification."
+              data-pdf="certificats/nouveau-certificat.pdf"
+            >
+              Voir en détail
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Section À propos & Compétences -->
+  <section id="apropos" class="section">
+    <div class="about-grid">
+      <div>
+        <h2>Pourquoi travailler avec moi ?</h2>
+        <p>
+          Étudiante en informatique passionnée par le développement web et logiciel, j'accorde une importance particulière à la <strong>clarté du design</strong>, à la <strong>fiabilité du code</strong> et au <strong>respect des délais</strong>.
+        </p>
+        <p>
+          Mon objectif est simple : transformer votre idée en un site web professionnel qui inspire confiance à vos visiteurs et valorise votre activité.
+        </p>
+      </div>
+      <div class="skills-box">
+        <h3>Technologies maîtrisées</h3>
+        <div class="skills-list">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>PHP</span>
+          <span>Python</span>
+          <span>SQL / MySQL</span>
+          <span>Git & GitHub</span>
+          <span>Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <section id="contact" class="section contact-section">
+    <div class="contact-card">
+      <h2>Prêt(e) à lancer votre site web ?</h2>
+      <p>Discutons de votre projet. Je vous réponds rapidement pour définir ensemble la meilleure solution.</p>
+      <div class="contact-actions">
+        <a href="mailto:bouraimaatinouke@gmail.com" class="btn btn-primary">Envoyer un e-mail</a>
+        <a href="https://github.com/bouraimaatinouke-byte" target="_blank" rel="noopener" class="btn btn-outline-light">Mon profil GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year">2026</span> Atinouke Bouraima — Développeuse Web. Tous droits réservés.</p>
+  </footer>
+
+  <!-- Fenêtre modale pour consulter les détails et le PDF d'un certificat -->
+  <div class="modal-overlay" id="certModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fermer">&times;</button>
+      <span class="item-badge badge-certificat">Certificat PDF</span>
+      <h3 id="modalTitle">Titre</h3>
+      <p class="modal-issuer" id="modalIssuer"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-pdf-actions" id="modalPdfActions">
+        <a href="#" id="modalOpenTab" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ouvrir le PDF dans un onglet ↗</a>
+      </div>
+
+      <div class="modal-pdf-viewer hidden" id="modalPdfViewer">
+        <iframe id="modalPdfFrame" title="Aperçu du certificat PDF" loading="lazy"></iframe>
+      </div>
+
+      <p class="modal-fallback hidden" id="modalFallback">
+        Aucun fichier PDF n'est encore lié à ce certificat ou le fichier est introuvable.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
