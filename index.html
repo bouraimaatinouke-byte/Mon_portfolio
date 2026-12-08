@@ -32,7 +32,7 @@
       <span class="badge">Disponible pour vos projets web</span>
       <h1>Je conçois des sites web modernes, rapides et sur mesure pour développer votre activité.</h1>
       <p>
-        Bonjour, je suis <strong>Bouraima Atinouke </strong>, développeuse web et étudiante en informatique.
+        Bonjour, je suis <strong>Atinouke Bouraima</strong>, développeuse web et étudiante en informatique.
         J'accompagne les entrepreneurs, marques et particuliers dans la création de leur présence en ligne.
       </p>
       <div class="hero-buttons">
@@ -118,7 +118,7 @@
       <article class="card item-card" data-category="projet">
         <div>
           <span class="item-badge badge-projet">Projet Python</span>
-          <h3>Application PyMoney</h3>
+          <h3>Application PayMoney</h3>
           <p>Outil de gestion financière permettant l'enregistrement des opérations, l'export de données et l'analyse graphique.</p>
         </div>
         <div>
@@ -177,30 +177,6 @@
         </div>
       </article>
 
-      <!-- MODÈLE POUR VOS FUTURS CERTIFICATS PDF (à dupliquer et modifier) -->
-      <article class="card item-card" data-category="certificat">
-        <div>
-          <span class="item-badge badge-certificat">Certificat PDF</span>
-          <h3>Titre du prochain Certificat</h3>
-          <p>Description courte des compétences acquises lors de cette formation.</p>
-        </div>
-        <div>
-          <p class="tags">Organisme • Année</p>
-          <div class="item-links">
-            <button
-              type="button"
-              class="btn-detail"
-              data-title="Titre du prochain Certificat"
-              data-issuer="Organisme formateur • Année"
-              data-desc="Détails complets de votre certification."
-              data-pdf="certificats/nouveau-certificat.pdf"
-            >
-              Voir en détail
-            </button>
-          </div>
-        </div>
-      </article>
-
     </div>
   </section>
 
@@ -232,14 +208,72 @@
     </div>
   </section>
 
-  <!-- Section Contact -->
+  <!-- Section Contact (Formulaire + WhatsApp + Instagram + E-mail + GitHub) -->
   <section id="contact" class="section contact-section">
     <div class="contact-card">
       <h2>Prêt(e) à lancer votre site web ?</h2>
-      <p>Discutons de votre projet. Je vous réponds rapidement pour définir ensemble la meilleure solution.</p>
+      <p>Remplissez le formulaire ci-dessous ou contactez-moi directement sur WhatsApp, Instagram ou par e-mail.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientName">Votre nom</label>
+            <input type="text" id="clientName" name="name" placeholder="Ex. Koffi Mensah" required>
+          </div>
+          <div class="form-group">
+            <label for="clientEmail">Votre e-mail</label>
+            <input type="email" id="clientEmail" name="email" placeholder="nom@exemple.com" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="clientMessage">Votre projet ou message</label>
+          <textarea id="clientMessage" name="message" rows="4" placeholder="Décrivez le site web que vous souhaitez créer, vos besoins ou vos délais..." required></textarea>
+        </div>
+
+        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+        <div class="form-submit-row">
+          <button type="submit" class="btn btn-primary">Envoyer par e-mail</button>
+          <button type="button" id="sendWhatsappForm" class="btn btn-whatsapp">Envoyer via WhatsApp</button>
+        </div>
+      </form>
+
+      <div class="contact-divider">
+        <span>Ou contactez-moi directement</span>
+      </div>
+
       <div class="contact-actions">
-        <a href="mailto:bouraimaatinouke@gmail.com" class="btn btn-primary">Envoyer un e-mail</a>
-        <a href="https://github.com/bouraimaatinouke-byte" target="_blank" rel="noopener" class="btn btn-outline-light">Mon profil GitHub</a>
+        <a
+          href="https://wa.me/229XXXXXXXX?text=Bonjour%20Atinouke%2C%20je%20souhaite%20discuter%20d%27un%20projet%20web."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-whatsapp"
+        >
+          WhatsApp
+        </a>
+        <a
+          href="https://instagram.com/votre_compte_instagram"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-instagram"
+        >
+          Instagram
+        </a>
+        <a
+          href="mailto:bouraimaatinouke@gmail.com"
+          class="btn btn-outline-light"
+        >
+          E-mail
+        </a>
+        <a
+          href="https://github.com/bouraimaatinouke-byte"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-outline-light"
+        >
+          GitHub
+        </a>
       </div>
     </div>
   </section>

@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 4. Modale Certificat PDF (fonctionne pour tous les certificats présents et futurs)
+  // 4. Modale Certificat PDF
   const modal = document.getElementById("certModal");
   const modalClose = document.getElementById("modalClose");
   const modalTitle = document.getElementById("modalTitle");
@@ -88,13 +88,11 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!modal) return;
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
-    // Libère le chargement du PDF à la fermeture
     if (modalPdfFrame) {
       modalPdfFrame.src = "";
     }
   };
 
-  // Délégation d'événement : capte aussi les nouveaux certificats ajoutés plus tard
   if (realisationsGrid) {
     realisationsGrid.addEventListener("click", (event) => {
       const btn = event.target.closest(".btn-detail");
@@ -121,4 +119,62 @@ document.addEventListener("DOMContentLoaded", () => {
       closeCertificateModal();
     }
   });
+
+  // 5. Validation et envoi du formulaire de contact (E-mail ou WhatsApp)
+  const WHATSAPP_NUMBER = "2290192810155";
+  const CONTACT_EMAIL = "bouraimaatinouke@gmail.com";
+
+  const contactForm = document.getElementById("contactForm");
+  const formFeedback = document.getElementById("formFeedback");
+  const sendWhatsappFormBtn = document.getElementById("sendWhatsappForm");
+
+  const getValidatedFormData = () => {
+    const name = (document.getElementById("clientName")?.value || "").trim();
+    const email = (document.getElementById("clientEmail")?.value || "").trim();
+    const message = (document.getElementById("clientMessage")?.value || "").trim();
+    const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    if (!name || !emailValid || !message) {
+      if (formFeedback) {
+        formFeedback.textContent = "Veuillez renseigner votre nom, une adresse e-mail valide et votre message.";
+      }
+      return null;
+    }
+
+    return { name, email, message };
+  };
+
+  if (contactForm && formFeedback) {
+    // Envoi par E-mail
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = getValidatedFormData();
+      if (!data) return;
+
+      const subject = encodeURIComponent(`Demande de projet web - ${data.name}`);
+      const body = encodeURIComponent(
+        `Nom : ${data.name}\nE-mail : ${data.email}\n\nMessage :\n${data.message}`
+      );
+
+      formFeedback.textContent = "Message prêt ! Ouverture de votre messagerie...";
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+      contactForm.reset();
+    });
+
+    // Envoi du contenu du formulaire via WhatsApp
+    if (sendWhatsappFormBtn) {
+      sendWhatsappFormBtn.addEventListener("click", () => {
+        const data = getValidatedFormData();
+        if (!data) return;
+
+        const text = encodeURIComponent(
+          `Bonjour Atinouke,\nJe m'appelle ${data.name} (${data.email}).\n\nVoici mon projet :\n${data.message}`
+        );
+
+        formFeedback.textContent = "Redirection vers WhatsApp avec votre message...";
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank", "noopener");
+        contactForm.reset();
+      });
+    }
+  }
 });
